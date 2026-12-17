@@ -1,0 +1,9 @@
+# Solo se guarda el proyecto: app/ y cuaderno/
+# (fotos, PDFs oficiales de Edison y versiones antiguas quedan fuera)
+*.jpg
+*.png
+EdBook1-*.pdf
+EdCreate pdf/
+cuaderno/Mision-Edison-cuaderno.pdf
+cuaderno/Mision-Edison-cuaderno-v*.pdf
+!cuaderno/Mision-Edison-cuaderno-v6.pdf
